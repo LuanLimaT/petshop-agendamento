@@ -26,4 +26,4 @@ Next.js 15 (App Router), React 19, TypeScript e Tailwind CSS 4.
 
 ---
 
-Desenvolvido por [Luan Lima](https://portfolio-luan2025.vercel.app).
+Desenvolvido por [Luan Lima](https://luanlima.vercel.app).

@@ -41,7 +41,7 @@ export const business = {
   shortName: "Pelúcia",
   address: "Quadra 104 Norte, Palmas-TO",
   hours: "Seg a Sex, 8h às 18h · Sáb, 8h às 13h",
-  portfolioUrl: "https://portfolio-luan2025.vercel.app",
+  portfolioUrl: "https://luanlima.vercel.app",
 }
 
 export const sizes: { id: Size; label: string; hint: string }[] = [
