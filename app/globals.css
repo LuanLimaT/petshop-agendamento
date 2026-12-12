@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fff8ef;
+  --color-sand: #fbeedd;
+  --color-ink: #1f2a44;
+  --color-soft: #5d6680;
+  --color-coral: #f26b3a;
+  --color-coral-dark: #d9542a;
+  --color-mint: #d7f2e6;
+  --color-teal: #12806b;
+  --color-sky: #e4efff;
+  --color-butter: #ffe9a8;
+  --color-line: #efe2d0;
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display-face), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-6xl px-5 md:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-coral px-6 py-3.5 text-sm font-bold text-white shadow-[0_10px_24px_-10px_rgba(242,107,58,0.8)] transition hover:bg-coral-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral disabled:cursor-not-allowed disabled:opacity-50 disabled:shadow-none;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-ink/10 bg-white px-5 py-3 text-sm font-bold text-ink transition hover:border-coral hover:text-coral;
+  }
+
+  .card {
+    @apply rounded-3xl border border-line bg-white;
+  }
+
+  .input {
+    @apply w-full rounded-2xl border-2 border-line bg-white px-4 py-3 text-sm outline-none transition placeholder:text-soft/60 focus:border-coral;
+  }
+
+  .label {
+    @apply mb-1.5 block text-sm font-bold;
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold;
+  }
+}
